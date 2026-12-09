@@ -37,7 +37,7 @@ const Suggestion = () => {
     axios.post("https://2zxjdrcbe6.execute-api.eu-west-2.amazonaws.com/v1/suggestions", JSON.stringify(data),  {
       headers: {
       'Content-Type': 'application/json',
-      'x-api-key': 'gma5wSaqQv8bZ6dVgF4JA1C64dO3pVvw5C8IsLbp'
+      'x-api-key': process.env.REACT_APP_SUGGESTIONS_API_KEY || ''
       }
     })
     .then(async(response) => {

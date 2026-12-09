@@ -31,3 +31,7 @@ coverage
 ###########################
 docs/_book/*
 docs/_books/*
+
+# local env files
+.env*
+!.env.example

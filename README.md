@@ -9,6 +9,12 @@ When adding new features the workflow:
 
 CHECK WARNINGS locally else the build will fail.
 
+## Environment variables
+
+Copy `.env.example` to `.env` and fill in the values. On Netlify, set the same variables in the site's environment settings.
+
+- `REACT_APP_SUGGESTIONS_API_KEY` – API Gateway key used by the suggestion form (`x-api-key` header).
+
 Please wait for review before merging.
 
 This project uses [Shelley](http://shelley.earth) which is a React UI framework which is under development outside of this project, [Shelley GitHub](https://github.com/action-is-hope/shelley). It uses a lesser known css pre-processor developed by Wix called [stylable](https://stylable.io).
